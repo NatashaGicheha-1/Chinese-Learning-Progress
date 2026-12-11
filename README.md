@@ -55,8 +55,7 @@
   - Understanding pronunciation and tones.
   - Developing listening skills on Chinese language.
   - Memorizing new vocabulary.
-* There were many moments when I felt overwhelmed.
-* Whenever this happened, I would take a break thenintentionally set aside more time to study instead of avoiding the challenge.
+* There were moments I felt overwhelmed. Whenever this happened, I would take a break then intentionally set aside more time to study instead of avoiding the challenge.
 * Despite the difficulties, I remained committed throughout the semester and earned a **B+ grade**.
 
 ### Key Lesson Learnt
@@ -82,15 +81,14 @@ https://www.youtube.com/watch?v=n9ArWpDSBJw&pp=ygUeaGFvIHlpIGR1byBtZWkgbGkgZGUgb
 ## HSK 1 Vocabulary
 <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/eeccca9a-1575-45df-a595-823584105daf" />
 
-* Laoshi *Wanjiku Mbugua* (my Chinese lecturer) regularly conducted vocabulary quizzes before lessons.
+* Laoshi regularly conducted vocabulary quizzes before lessons.
 * At the beginning, my performance was not very strong because I relied heavily on rereading vocabulary lists.
-* Total number of words=150
 * Over time, I developed a more effective study strategy:
-  1. Read the English meaning.
+  1. Read the English translation
   2. Recall the Chinese translation from memory.
   3. Write it down.
   4. Check whether it was correct.
-* This active recall approach significantly improved my retention compared to simply rereading vocabulary.
+* This active recall approach significantly improved my retention compared to simply rereading the vocabulary.
 ---
 
 ## Chinese II 
@@ -100,16 +98,16 @@ https://www.youtube.com/watch?v=n9ArWpDSBJw&pp=ygUeaGFvIHlpIGR1byBtZWkgbGkgZGUgb
   - Pronunciation principles
   - Class expectations
   - Effective study habits
-* Although I earned a **B grade**, which was slightly lower than my previous grade in Chinese Class I, I felt that my practical understanding of Mandarin improved considerably.
+* Although I earned a **B grade**, which was slightly lower than my previous grade in Chinese Class I, I felt my practical understanding of Mandarin improve.
 * I was more comfortable engaging with the language and had greater confidence in my ability to learn independently.
 
 ## Content covered in Chinese II  Class?
-1. Family members and how to introduse them.
+1. Family members and how to introduce them.
 2. Food and drinks
 3. Giving directions.
 4. Self Introduction.
 5. Two tongue twisters.
-6. Culture: Birthdays, Confucius, Mencius, Xunzi and Daoism.
+6. Culture: Birthdays. Religion and Philosophers: Confucius, Mencius, Xunzi and Daoism.
 7. Knot tying.
 8. Telling weather and time
 
