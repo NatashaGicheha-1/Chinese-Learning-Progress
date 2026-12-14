@@ -1,13 +1,17 @@
 # CHINA TRIP
 April 17 – May 2, 2027
 Explore China’s rich culture, history, and innovation.
+Roughly 2 Weeks
 
 ## Expectations
 * Experience a different culture.
 * Find out more about China and how it can be used to my advantage.
+
+## Things to do
+* Find out other people's experiences, those who went previously.
+* Keep researching about China till you find what you can do with it and implement them
   
 ## Places to Visit:
-
 * Beijing
 * Luoyang
 * Zhengzhou
@@ -16,9 +20,7 @@ Explore China’s rich culture, history, and innovation.
 * Yangshuo
 * Shenzhen
 
-
 ## Key highlights of activities (among others):
-
 * Kung Fu training at Shaolin Temple
 * Chinese Calligraphy lessons
 * Cooking classes
